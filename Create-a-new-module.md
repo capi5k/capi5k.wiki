@@ -119,7 +119,7 @@ This files are listed below :
 └── roles.rb
 ```
 
-The trick is to link this module and to add as a dependency of itself (yes it's possible).
+The trick is to link this module and to add it as a dependency of itself (yes it's possible).
 
 From the root directory of the modules : 
 ```
