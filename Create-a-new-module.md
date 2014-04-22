@@ -30,3 +30,16 @@ end
 ```
 
 Finally all the roles used in the ```recipe.rb``` have to be externalized in the file roles.rb. This way we can override them in  specific projects.
+
+## roles.rb
+
+This file is responsible for defining the roles used in the ```recipe.rb``` file.
+Each module is shipped with default roles which are most of the time defined from an xp5k role.
+
+``` ruby
+role :web do
+  $myxp.get_deployed_nodes('web')
+end
+```
+
+Usually the roles (or part of) are overriden by the project file ``` roles.rb```.
