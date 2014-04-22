@@ -21,3 +21,11 @@ A project contains at least the following files :
 ├── README.md      How to use the project
 
 ```
+
+### The Capfile of a project
+
+This is the place for customizing your deployment. You can
+* chain the modules you have imported,
+* add your own tasks and chain them to existing ones
+* or even override predefined tasks.
+
