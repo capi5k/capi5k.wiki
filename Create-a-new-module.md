@@ -102,7 +102,7 @@ end
 ## Testing locally
 
 If you walk through the [capi5k-hello](https://github.com/capi5k/capi5k-hello) module, 
-you'll see that other files that makes the module looks like a capi5k project (actually there is no real differences between projects and modules). 
+you'll see other files that makes the module looks like a capi5k project (actually there is no real differences between projects and modules). 
 This files are listed below : 
 
 ```
