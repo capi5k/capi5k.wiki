@@ -46,7 +46,7 @@ Usually the roles (or part of) are overriden by the project file ``` roles.rb```
 
 ### Example - hello module
 
-The capi5k-hello shows you a very simple capi5k module which only update the debian packages list once the nodes have been deployed.
+The [capi5k-hello](https://github.com/capi5k/capi5k-hello) shows you a very simple capi5k module which only update the debian packages list once the nodes have been deployed.
 
 ``` ruby
 # recipe.rb
