@@ -48,8 +48,8 @@ Usually the roles (or part of) are overriden by the project file ``` roles.rb```
 
 The [capi5k-hello](https://github.com/capi5k/capi5k-hello) shows you a very simple capi5k module which only update the debian packages list once the nodes have been deployed.
 
+* recipe.rb
 ``` ruby
-# recipe.rb
 set :hello_path, "#{recipes_path}/hello"
 
 load "#{hello_path}/roles.rb"
@@ -70,14 +70,35 @@ namespace :hello do
 end
 ```
 
+* roles.rb
 ``` ruby
-# roles.rb
 role :role1 do
   $myxp.role_with_name('role1').servers
 end
-
 ```
-
+ 
+* package.json
+```javascript
+{
+  "name": "hello",
+  "version": "0.0.1",
+  "description": "hello module",
+  "main": "recipe.rb",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/capi5k/capi5k-hello.git"
+  },
+  "author": "msimonin",
+  "license": "BSD-2-Clause",
+  "bugs": {
+    "url": "https://github.com/capi5k/capi-hello/issues"
+  },
+  "homepage": "https://github.com/capi5k/hello"
+}
+```
 ## Testing locally
 
 You can test your module locally without publishing it to a central repository.
