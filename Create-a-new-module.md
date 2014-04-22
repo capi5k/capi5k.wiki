@@ -45,3 +45,9 @@ end
 Usually the roles (or part of) are overriden by the project file ``` roles.rb```.
 
 ## Testing locally
+
+You can test your module locally without publishing it to a central repository.
+
+(TODO)
+
+* use npm link
