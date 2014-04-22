@@ -1,4 +1,4 @@
-* The first step to learn capi5k is to try to build a new project, you can follow the followinf tutorial :
+* The first step to learn capi5k is to try to build a new project, you can follow the tutorial :
 
 [Create a project](Create-a-new-project)
 
