@@ -1,6 +1,15 @@
+## Users and developpers
+
 * See the prerequisites : 
 
 [Prerequisites](Prerequisites)
+
+
+## Users 
+
+[Use a project](Use-a-project)
+
+## Developpers
 
 * The first step to learn capi5k is to try to build a new project, you can follow the tutorial :
 
