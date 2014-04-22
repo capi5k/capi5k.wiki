@@ -11,6 +11,7 @@ Capi5k consists in a set of convention over Capisatrano, and npm. It also makes 
 ## Users 
 
 * Install your first module, and deploy it.
+
 [Use a project](Use-a-project)
 
 ## Developpers
