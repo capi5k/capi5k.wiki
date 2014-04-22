@@ -102,8 +102,20 @@ end
 ## Testing locally
 
 If you walk through the [capi5k-hello](https://github.com/capi5k/capi5k-hello) module, 
-you'll see that other files that makes the module looks like a capi5k project itself (actually there is no difference between project and modules).
+you'll see that other files that makes the module looks like a capi5k project (actually there is no real differences between projects and modules). 
+This files are listed below : 
 
-(TODO)
+```
+.
+├── Capfile        entry point (will load deploy.rb)
+├── config         contains deployment parameters aswell as xp5k reservation
+├── config.rb      specific configuration (ssh keys ...)
+├── Gemfile        Gemfile
+├── Gemfile.lock
+├── output.rb      for pretty printed output (loaded from recipe.rb)
+├── package.json   
+├── README.md
+├── recipe.rb
+└── roles.rb
+```
 
-* use npm link
