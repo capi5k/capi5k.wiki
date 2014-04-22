@@ -3,8 +3,8 @@ Capi5k project includes 0, 1 or several modules to configure your nodes.
 
 ## Where to start
 
-At the moment, the best way to get started is tho clone an existing project and makes your changes to it.
-You can have a look to 
+At the moment, the best way to get started is to clone an existing project and makes your changes to it.
+You can have a look to the [capi5k](https://github.com/capi5k/capi5k) repository and go through the different branches.
 
 ## Files hierarchy
 
