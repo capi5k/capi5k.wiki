@@ -1,1 +1,3 @@
-Welcome to the capi5k wiki!
+
+* Create a new module (TODO)
+* Create a new project (TODO)
