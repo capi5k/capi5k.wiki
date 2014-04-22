@@ -119,3 +119,18 @@ This files are listed below :
 └── roles.rb
 ```
 
+The trick is to link this module and to add as a dependency of itself (yes it's possible).
+
+From the root directory of the modules : 
+```
+$) npm link
+
+/home/msimonin/.nvm/v0.10.22/lib/node_modules/hello -> /home/msimonin/github/capi5k-hello
+```
+
+Then add it as dependency
+```
+$) npm link hello
+
+/home/msimonin/github/capi5k-hello/node_modules/hello -> /home/msimonin/.nvm/v0.10.22/lib/node_modules/hello -> /home/msimonin/github/capi5k-hello
+```
