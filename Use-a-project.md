@@ -1,4 +1,8 @@
 
+In this page we take the master branch of the capi5k repository wich contains a sample of capi5k project.
+
+## Installation
+
 Clone the repository, it can be used as a skeleton for your future project.
 
 ```
@@ -34,15 +38,15 @@ rabbitmq@0.0.1 node_modules/rabbitmq
 
 You're done with the installation.
 
-Setup
-=====
+## Setup
+
 
 Change the ```config.rb``` file accordingly to your parameters.
 
 Note that with the gateway set, you will run the scripts directly from your local computer.
 
-Usage
-=====
+## Usage
+
 
 Check the available tasks : 
 ```
@@ -68,8 +72,8 @@ cap submit    # Submit jobs
 
 According to the Capfile launching ```cap automatic``` will install rabbitmq on the deployed nodes.
 
-Roles
-=====
+## Roles
+
 
 Each module is shipped with predefined roles. For instance the rabbitmq module needs only one role wich define what nodes should have rabbitmq installed.
 It can be found in the ```roles.rb``` of the module (in node_modules/rabbitmq/roles.rb). By default rabbitmq will be installed on nodes belonging to an xp5k roles or job with name ```rabbitmq```.
