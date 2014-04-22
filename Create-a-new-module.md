@@ -1,6 +1,6 @@
 ## Files hierarchy
 
-A module contains at least the following files.
+A module contains at least the following files. 
 
 ```
 .
@@ -43,6 +43,40 @@ end
 ```
 
 Usually the roles (or part of) are overriden by the project file ``` roles.rb```.
+
+### Example - hello module
+
+The capi5k-hello shows you a very simple capi5k module which only update the debian packages list once the nodes have been deployed.
+
+``` ruby
+# recipe.rb
+set :hello_path, "#{recipes_path}/hello"
+
+load "#{hello_path}/roles.rb"
+load "#{hello_path}/output.rb"
+
+namespace :hello do
+
+  desc 'Configuration'
+  task :default do
+    date
+  end
+
+  task :date, :roles => [:role1] do
+    set :user, "root"
+    run "apt-get update"
+  end
+
+end
+```
+
+``` ruby
+# roles.rb
+role :role1 do
+  $myxp.role_with_name('role1').servers
+end
+
+```
 
 ## Testing locally
 
