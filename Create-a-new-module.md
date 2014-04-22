@@ -96,12 +96,13 @@ end
   "bugs": {
     "url": "https://github.com/capi5k/capi-hello/issues"
   },
-  "homepage": "https://github.com/capi5k/hello"
+  "homepage": "https://github.com/capi5k/capi5k-hello"
 }
 ```
 ## Testing locally
 
-You can test your module locally without publishing it to a central repository.
+If you walk through the [capi5k-hello](https://github.com/capi5k/capi5k-hello) module, 
+you'll see that other files that makes the module looks like a capi5k project itself (actually there is no difference between project and modules).
 
 (TODO)
 
