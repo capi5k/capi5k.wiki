@@ -134,3 +134,5 @@ $) npm link hello
 
 /home/msimonin/github/capi5k-hello/node_modules/hello -> /home/msimonin/.nvm/v0.10.22/lib/node_modules/hello -> /home/msimonin/github/capi5k-hello
 ```
+
+If everything went well, you should be able to run the tasks.
