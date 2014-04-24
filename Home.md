@@ -23,3 +23,7 @@ Capi5k consists in a set of convention over Capistrano, and npm. It also makes u
 * For those who want to create a new capi5k module, have a look to :
 
 [Create a module](Create-a-new-module)
+
+## Restrictions
+
+* Modules cannot be nested.
