@@ -28,4 +28,4 @@ Capi5k consists in a set of convention over Capistrano, and npm. It also makes u
 
 ## Restrictions
 
-* Modules cannot be nested.
+* Modules cannot be nested (considering to remove npm...)
