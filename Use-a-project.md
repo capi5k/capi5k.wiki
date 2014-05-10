@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 Download the skeleton of a project. It can be achieve by downloading the tarball / zip or cloning the repository ```capi5k-init```.
 
@@ -36,13 +36,6 @@ Use `bundle show [gemname]` to see where a bundled gem is installed.
 
 ```
 
-Then install the needed modules for the project, we assume that ``` npm ``` (node package manager) is installed. 
-The following will install all the dependencies specified in the file ```package.json```.
-
-```
-$) npm install
-```
-
 You're done with the installation.
 
 ## Setup
@@ -75,4 +68,46 @@ cap submit    # Submit jobs
 * invoke is capistrano built-in task
 * deploy is an xp5k common task
 
+# Add dependencies to your project
 
+Open ```package.json``` and add your dependencies, for instance : 
+
+```
+  "dependencies": {
+    "hadoop": "https://github.com/capi5k/capi5k-hadoop/tarball/master" 
+   }  
+```
+
+## Install the dependencies
+
+We assume that ``` npm ``` (node package manager) is installed. 
+The following will install all the dependencies specified in the file ```package.json```.
+
+```
+$) npm install
+```
+
+Running again ``` cap -T `` will show new tasks added to your project : 
+
+```
+cap automatic                    # Automatic deployment
+cap clean                        # Remove all running jobs
+cap deploy                       # Deploy with Kadeploy
+cap describe                     # Describe the cluster
+cap hadoop                       # Install hadoop on nodes
+cap hadoop:cluster:format_hdfs   # Format the cluster
+cap hadoop:cluster:start         # Start the cluster
+cap hadoop:cluster:status        # Status of the cluster
+cap hadoop:cluster:stop          # Stop the cluster
+cap hadoop:configure             # configure nodes
+cap hadoop:configure:core_site   # configure core-site.xml
+cap hadoop:configure:mapred_site # configure mapred-site.xml
+cap hadoop:configure:topology    # create the topology of the cluster
+cap hadoop:prepare               # Prepare nodes
+cap hadoop:prepare:install       # Download tarball
+cap hadoop:prepare:packages      # Install extra pacakges
+cap hadoop:prepare:permissions   # Give msimonin permission to deploy hadoop
+cap invoke                       # Invoke a single command on the remote servers.
+cap shell                        # Begin an interactive Capistrano session.
+cap submit                       # Submit jobs
+``` 
