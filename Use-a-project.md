@@ -1,19 +1,28 @@
-In this page we take the master branch of the capi5k repository wich contains a sample of capi5k project.
-
 ## Installation
 
-Clone the repository, it can be used as a skeleton for your future project.
+Download the skeleton of a project. It can be achieve by downloading the tarball / zip or cloning the repository ```capi5k-init```.
 
+tarball : 
 ```
-$) git clone https://github.com/capi5k/capi5k.git 
+$) wget https://github.com/capi5k/capi5k-init/tarball/master
 ```
 
-Inside the repository, install the dependencies.
+zipfile :
+``` 
+$) https://github.com/capi5k/capi5k-init/zibball/master
+````
+
+alternatively clone the repo : 
+```
+$) git clone https://github.com/capi5k/capi5k-init.git 
+```
+
+Inside the repository, install the gem dependencies.
 
 First the needed gems, we assume that bundle is installed. We encourage to use rvm or rbenv to manage your ruby environment.
 
 ``` 
-$)cd capi5k 
+$)cd capi5k-init
 ```
 
 ```
@@ -32,7 +41,6 @@ The following will install all the dependencies specified in the file ```package
 
 ```
 $) npm install
-rabbitmq@0.0.1 node_modules/rabbitmq
 ```
 
 You're done with the installation.
@@ -56,7 +64,6 @@ cap clean     # Remove all running jobs
 cap deploy    # Deploy with Kadeploy
 cap describe  # Describe the cluster
 cap invoke    # Invoke a single command on the remote servers.
-cap rabbitmq  # Deploy RabbitMQ on nodes
 cap shell     # Begin an interactive Capistrano session.
 cap submit    # Submit jobs
 ```
@@ -65,25 +72,7 @@ cap submit    # Submit jobs
 * deploy is an xp5k common task  
 * describe is an xp5k common task
 * invoke is capistrano built-in task
-* rabbitmq is an imported task (more precisely namespace), loaded from ```config.deploy.rb```
 * invoke is capistrano built-in task
 * deploy is an xp5k common task
 
-According to the Capfile launching ```cap automatic``` will install rabbitmq on the deployed nodes.
 
-## Roles
-
-
-Each module is shipped with predefined roles. For instance the rabbitmq module needs only one role wich define what nodes should have rabbitmq installed.
-It can be found in the ```roles.rb``` of the module (in node_modules/rabbitmq/roles.rb). By default rabbitmq will be installed on nodes belonging to an xp5k roles or job with name ```rabbitmq```.
-
-Since we deploy using ```config/deploy/xp5k``` wich defined a job with name ```sample```, we need to override the role ```rabbitmq``` by creating a ```roles.rb``` file in the root directory of the projectory.
-
-One situation where it is worth to override the default role is when working with static hostnames (for example outside grid'5000), you could have something like :
-```
-$) cat roles.rb
-def role_rabbitmq
-  $myxp.get_deployed_nodes('sample')
-end
-
-```
