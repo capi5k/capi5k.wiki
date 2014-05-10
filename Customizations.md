@@ -17,4 +17,4 @@ def role_*
   # static
   ['node1', 'node2', ...]
 end
-```ruby
+```
