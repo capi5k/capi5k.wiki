@@ -4,6 +4,8 @@ A Capi5k project can be seen as a mixin of tasks.
 
 Capi5k consists in a set of convention over Capistrano, and npm. It also makes use of xp5k for job submission and deployment on Grid'5000. 
 
+Don't forget that it is very very experimental !
+
 ## Users and developpers
 
 * See the prerequisites : 
