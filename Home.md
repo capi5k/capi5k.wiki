@@ -16,6 +16,10 @@ Capi5k consists in a set of convention over Capistrano, and npm. It also makes u
 
 [Use a project](Use-a-project)
 
+* Customize your deployment. 
+
+[Customizations](Customizations)
+
 ## Developpers
 
 * The first step to learn capi5k is to try to build a new project, you can follow the tutorial :
