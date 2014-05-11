@@ -14,6 +14,8 @@ Don't forget that it is very very experimental !
 
 ## Users 
 
+[Getting started](Getting-started)
+
 * Install your first module, and deploy it.
 
 [Use a project](Use-a-project)
