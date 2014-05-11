@@ -1,6 +1,6 @@
 Capi5k is an attempt for making the deployments on Grid'5000 (and beyond) easier, reusable and shareable. It is based on the use of modules, each module will install and configure something on nodes. You can write your own modules and publish them so that everyone can reuse them.
 
-A Capi5k project can be seen as a mixin of tasks. 
+A Capi5k project can be seen as a mixin of Capistrano tasks. 
 
 Capi5k consists in a set of convention over Capistrano, and npm. It also makes use of xp5k for job submission and deployment on Grid'5000. 
 
