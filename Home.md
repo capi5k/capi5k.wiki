@@ -36,4 +36,4 @@ Don't forget that it is very very experimental !
 
 ## Restrictions
 
-* Modules cannot be nested (considering to remove npm...)
+* Modules cannot be nested : that's because npm management system doesn't fit into the way we load the recipes. 
