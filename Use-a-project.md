@@ -43,3 +43,6 @@ cap invoke                       # Invoke a single command on the remote servers
 cap shell                        # Begin an interactive Capistrano session.
 cap submit                       # Submit jobs
 ``` 
+
+You can now used them, for instance ```cap hadoop``` will install hadoop on the nodes.
+
