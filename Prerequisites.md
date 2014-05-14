@@ -11,3 +11,11 @@ base_uri: https://api.grid5000.fr/3.0
 username: "###"
 password: "###"
 ```
+
+## From scratch (rvm setup)
+
+* Install rvm : http://rvm.io/rvm/install with at least one ruby version (eg : 1.9.x, 2.1.x)
+* Install bower
+ * If you have nodejs installed : ```npm install -g bower````
+ * If not, install npm : https://github.com/creationix/nvm with at least one nodejs version (eg : 0.10.26 )
+
