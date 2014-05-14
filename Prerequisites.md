@@ -19,7 +19,7 @@ password: "###"
  * If you have nodejs installed : ```npm install -g bower````
  * If not, install npm : https://github.com/creationix/nvm with at least one nodejs version (eg : 0.10.26 )
 * Install bundler : ```gem install bundler```
-* Configure restfully (which will be installed with bundler later) : 
+* Configure restfully (which will be installed by bundler later) : 
 
 ```
 $) cat ~/.restfully/api.grid5000.fr.yml 
