@@ -1,5 +1,3 @@
-# Getting started
-
 ## Your first project
 
 
