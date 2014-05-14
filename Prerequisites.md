@@ -28,3 +28,5 @@ username: "###"
 password: "###"
 ```
 * Finally install xpm : ```gem install xpm```
+
+You should now be able to go through the [Getting started](Getting-started)
