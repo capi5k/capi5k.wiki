@@ -27,3 +27,4 @@ base_uri: https://api.grid5000.fr/3.0
 username: "###"
 password: "###"
 ```
+* Finally install xpm : ```gem install xpm```
