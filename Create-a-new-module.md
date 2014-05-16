@@ -1,3 +1,6 @@
+TODO : rewrite this with bower.
+
+
 ## Files hierarchy
 
 A module contains at least the following files. 
