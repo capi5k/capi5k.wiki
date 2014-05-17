@@ -1,8 +1,8 @@
-Before going through this tutorial, be sure to have read the [Getting started](https://github.com/capi5k/capi5k/wiki/Getting-started) tutorial.
+Before going through this tutorial, be sure to have read the [Getting started section](http://capi5k.github.io/capi5k/).
 
 # Add dependencies to your project
 
-Open ```package.json``` and add your dependencies, for instance : 
+Open ```bower.json``` and add your dependencies, for instance : 
 
 ```
   "dependencies": {
@@ -12,12 +12,14 @@ Open ```package.json``` and add your dependencies, for instance :
 
 ## Install the dependencies
 
-We assume that ``` npm ``` (node package manager) is installed. 
-The following will install all the dependencies specified in the file ```package.json```.
+We assume that ``` xpm ``` (eXPerience Manager) is installed. 
+The following will install all the dependencies specified in the file ```bower.json```.
 
 ```
-$) npm install
+$) xpm install
 ```
+
+Note : ``` xpm ``` is a wrapper to *bower*.
 
 Running again ``` cap -T `` will show new tasks added to your project : 
 
@@ -45,4 +47,3 @@ cap submit                       # Submit jobs
 ``` 
 
 You can now used them, for instance ```cap hadoop``` will install hadoop on the nodes.
-
