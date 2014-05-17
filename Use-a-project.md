@@ -6,7 +6,7 @@ Open ```bower.json``` and add your dependencies, for instance :
 
 ```
   "dependencies": {
-    "hadoop": "https://github.com/capi5k/capi5k-hadoop/tarball/master" 
+    "capi5k-hadoop": "https://github.com/capi5k/capi5k-hadoop/tarball/master" 
    }  
 ```
 
