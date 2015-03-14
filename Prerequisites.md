@@ -37,4 +37,4 @@ set :ssh_public,  File.join(ENV["HOME"], ".ssh", "id_rsa_insideg5k.pub")
 
 
 
-You should now be able to go through the [Getting started](Getting-started)
+You should now be able to go through the [Quick start](http://capi5k.github.io/capi5k/)
