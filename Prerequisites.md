@@ -1,10 +1,10 @@
 Prerequisites
 =============
 
-* ruby environment. Use rvm or rbenv and bundler.
-* bower installed
+* ruby environment. Use rvm or rbenv and bundler,
 * restfully installed and configured
-* xpm installed and configured.
+* xpm installed and configured
+* bower installed (can be skipped at the first place)
 
 ## From scratch (rvm setup)
 
