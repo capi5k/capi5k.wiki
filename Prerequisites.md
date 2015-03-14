@@ -34,7 +34,9 @@ set :ssh_public,  File.join(ENV["HOME"], ".ssh", "id_rsa.pub")
 
 You should now be able to go through the [Quick start](http://capi5k.github.io/capi5k/)
 
-## Complete setup (can be skipped if you don't use capi5k modules)
+## Complete setup
+
+> can be skipped if you don't use capi5k modules
 
 For the complete setup, you will need to install bower as module dependency manager : 
 
