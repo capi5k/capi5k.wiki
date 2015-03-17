@@ -23,6 +23,7 @@ password: "###"
 and configure the connection parameters in ```~/.xpm/connection.rb``` :
 
 ```ruby
+# Fill it with your g5k login
 set :g5k_user, "msimonin"
 # gateway
 set :gateway, "#{g5k_user}@access.grid5000.fr"
